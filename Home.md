@@ -47,3 +47,12 @@ flowchart LR
 | `P3` | `Ideas` | [`#5`](https://github.com/Colorado-Startups/aero-plateau/issues/5), [`#6`](https://github.com/Colorado-Startups/aero-plateau/issues/6) | Test `/mcp` in desktop AI apps; add local startup events & investors |
 | `P0`/`P1` | `Done` | [`#7`](https://github.com/Colorado-Startups/aero-plateau/issues/7) / [`#8`](https://github.com/Colorado-Startups/aero-plateau/pull/8) / [`#10`](https://github.com/Colorado-Startups/aero-plateau/pull/10) / [`#11`](https://github.com/Colorado-Startups/aero-plateau/pull/11) / [`#1`](https://github.com/Colorado-Startups/aero-plateau/issues/1) | Live `aeroplateau.co` launch + 8-road `96 sq mi` sync + Wave 3A OSS parity |
 | Board | Live | [`Project #25`](https://github.com/orgs/Colorado-Startups/projects/25) | Complete prioritized backlog |
+
+## 🤝 Attribution & Region Games Sync
+
+> Built jointly by Colorado Startups and Colorado Compute.
+
+| Metric | State | Tracker |
+| --- | --- | --- |
+| Region Games Hub | `Aero Plateau` ranked live #1 to #6 on `coloradostartups.org` (`website#234`, `ce462ef`) | [`Project #25`](https://github.com/orgs/Colorado-Startups/projects/25) |
+| Co-Brand & Site | `aeroplateau.co` synchronized with `/regions/aero-plateau/` | [Issues](https://github.com/Colorado-Startups/aero-plateau/issues) |
