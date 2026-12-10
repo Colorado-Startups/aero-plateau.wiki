@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0-rc.3/dist/crests/aero-plateau-512.png" alt="Aero Plateau crest: a pegasus" width="96">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/aero-plateau-512.png" alt="Aero Plateau crest: a pegasus" width="96">
 
 # Aero Plateau Wiki
 
