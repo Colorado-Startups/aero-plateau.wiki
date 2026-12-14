@@ -8,12 +8,12 @@ flowchart LR
   LOOP["I-70 · E-470 · I-25 · I-225<br/>(98 sq mi · 1.03x SV · 15.5 mi)"] --> ASTRO["Astro 7 Static Site<br/>+ 10-Tool Worker /mcp (dec0880)"]
   CS["coloradostartups.org<br/>/data/regions.json (4ebea4e)"] -.-> ASTRO
   ASTRO --> LIVE["aeroplateau.co<br/>HTTP/2 200 · Active DNSSEC"]
-  LIVE --> RG["#4 of 6 Colorado Startups Regions<br/>Score 13 (6S · 0I · 2E · 5R)"]
+  LIVE --> RG["#5 of 6 Colorado Startups Regions<br/>Score 20 (7S · 1I · 1E · 11R)"]
 ```
 
 [![Map of Aero Plateau](https://coloradostartups.org/maps/aero-plateau.svg)](https://coloradostartups.org/regions/aero-plateau/)
 
-## 📊 KPIs & Live Rank (`#4 of 6`)
+## 📊 KPIs & Live Rank (`#5 of 6`)
 
 | Metric | Value | Source |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ flowchart LR
 | Footprint & Loop | `98 sq mi` (`1.03x` Silicon Valley, `15.5 mi` span, `4` highways: `I-70 · E-470 · I-25 · I-225`) | [`website#257`](https://github.com/Colorado-Startups/website/pull/257) / [`aero-plateau#14`](https://github.com/Colorado-Startups/aero-plateau/pull/14) |
 | Core Cities (`3`) | `Centennial`, `Lone Tree`, `Greenwood Village` | `data/cs-regions.json` |
 | Nearby (`11`) | `Watkins`, `Englewood`, `Parker`, `Littleton`, `Highlands Ranch`, `Castle Rock`, `Bennett`, `Foxfield`, `Dove Valley`, `Inverness`, `Meridian` | `data/cs-regions.json` |
-| 4-Way Tally (`asOf: 2026-12-11`) | `6` Startups · `0` Investors · `2` Events · `5` Resources (score `13`, `#4 of 6`) | Live `/data/cs-regions.json` |
+| 4-Way Tally (`asOf: 2026-12-14`) | `7` Startups · `1` Investor · `1` Event · `11` Resources (score `20`, `#5 of 6`) · `1` Sponsor · `0` Mentors | Live [`cs-regions.json`](https://coloradostartups.org/data/cs-regions.json) via shared `region/` |
 | MCP & Discovery | [`aeroplateau.co/mcp`](https://aeroplateau.co/mcp) (`10` tools), `api-catalog`, `server-card.json`, `ai-catalog.json`, `llms.txt` | `site/worker/mcp.ts` |
 
 ## 🧭 Verified Anchors (`9`)
