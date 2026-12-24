@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.0.0/dist/crests/aero-plateau-512.png" alt="Aero Plateau crest: a pegasus" width="84">
+<img src="https://raw.githubusercontent.com/Colorado-Startups/brand/v5.10.0/dist/crests/aero-plateau-512.png" alt="Aero Plateau crest: a pegasus" width="84">
 
 # Aero Plateau Wiki
 
@@ -74,6 +74,7 @@ flowchart LR
 
 | Milestone / Doc | Reference | Outcome |
 | --- | --- | --- |
+| Hero Agents Rename & `brand@v5.10.0` | [`PR #22`](https://github.com/Colorado-Startups/aero-plateau/pull/22) (`6e428a1`, Board `#25` `Done`) | Pinned `brand@v5.10.0` crest and Decision 147 Hero Agents disclosure; redeployed `aero-plateau-site` from `website@94fa1658` (`2026-12-24`) |
 | `98 sq mi` 4-Highway Loop Sync | [`PR #14`](https://github.com/Colorado-Startups/aero-plateau/pull/14) (`dec0880`) | Synced `I-70 · E-470 · I-25 · I-225` (`98 sq mi`, `15.5 mi`, `1.03x` SV) & deployed (`5be1a1a9`) |
 | `96 sq mi` 8-Road Loop Sync | [`PR #11`](https://github.com/Colorado-Startups/aero-plateau/pull/11) (`ae27b44`) | Prior `website#224` regional boundary sync |
 | Astro 7 + `/mcp` Launch & OSS Parity | [`PR #10`](https://github.com/Colorado-Startups/aero-plateau/pull/10) · [`PR #8`](https://github.com/Colorado-Startups/aero-plateau/pull/8) | Live `aeroplateau.co`, `10` `/mcp` tools, `ci-standard.yml` (`ci / ci-ok` + `DCO`) |
